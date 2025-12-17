@@ -1,3 +1,5 @@
 cake
 plant 
 water
+car
+school
